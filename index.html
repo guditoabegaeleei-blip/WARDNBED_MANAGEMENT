@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ward & Bed Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Ward & Bed Management</h2>
+
+    <h3>Add Ward</h3>
+    <input id="wardName" placeholder="Ward Name">
+    <input id="wardType" placeholder="Ward Type (ICU, General)">
+    <input id="capacity" type="number" placeholder="Capacity">
+    <button id="addWardBtn">Add Ward</button>
+
+    <h3>Assign Bed</h3>
+    <input id="patient" placeholder="Patient Name">
+    <select id="wardSelect"></select>
+    <button id="assignBtn">Assign Bed</button>
+
+    <ul id="list"></ul>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
